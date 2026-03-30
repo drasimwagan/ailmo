@@ -1,0 +1,7 @@
+torch>=2.0
+tiktoken
+numpy
+gradio
+pandas
+datasets
+lm-eval>=0.4

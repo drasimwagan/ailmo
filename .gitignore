@@ -1,0 +1,33 @@
+# Data (binary token files are large)
+data/*.bin
+data/*.txt
+data/metadata.json
+
+# Checkpoints (model weights are ~1.2GB each)
+checkpoints/
+
+# Results (training logs, eval results)
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
